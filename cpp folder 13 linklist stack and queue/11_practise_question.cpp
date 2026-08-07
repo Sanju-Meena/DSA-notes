@@ -1,7 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<vector>
-
+#include<bits/stdc++.h>
 using namespace std;
 /* Q1: delete middle element from stack;
    Q2: valid paranthesis: ([{()}]){} is balanced;

@@ -1,9 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
-
+#include<bits/stdc++.h> 
 using namespace std;
 //  Morris traversal in a binary search tree;
 // flat a bst and make a linked list whose left pointer point 

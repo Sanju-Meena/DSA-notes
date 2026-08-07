@@ -18,7 +18,7 @@ void arry(int v[],int n){
     else{cout<<*fd <<" is present"<<endl;}
 
     //reverse a vector;    
-    string st[4] = {" parianka"," meena"," weds"," sanjay"};
+    string st[4] = {" parianka"," meena"," maya"," sanjay"};
     reverse(st,st+4); 
     for(auto ir :st){cout<<ir;} cout<<endl;
 
@@ -45,7 +45,7 @@ int main(){
     // else{cout<<fd <<" is present"<<endl;}
 
     //reverse a vector;    
-    vector<string> st = {" sanjay"," meena"," weds"," priyanka"};
+    vector<string> st = {" sanjay"," meena"," madhu"," priyanka"};
     reverse(st.begin(),st.end()); 
     for(auto ir :st){cout<<ir;} cout<<endl;
 

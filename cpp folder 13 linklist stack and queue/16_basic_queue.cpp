@@ -1,4 +1,4 @@
-#include<iostream>
+#include<bits/stdc++.h>
 using namespace std;
 // // Queue is a FIFO data structure and all operation happen of TC O(1) but if we pop then it loss free space ;
 // // To used free space we have used circular queue;

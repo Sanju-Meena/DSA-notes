@@ -1,9 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
-
+#include<bits/stdc++.h> 
 using namespace std;
 // Q1; make a tree from the given array of inorder and preorder;
 // Q2; make a tree from the given array of inorder and postorder;

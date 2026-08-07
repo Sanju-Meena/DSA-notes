@@ -1,9 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
-
+#include<bits/stdc++.h> 
 using namespace std;
 /*
 Q1; check the tree is valid bst; good question in leet code bcz LLONG_INTMIN and LLONG_INTMAX use karna pada;

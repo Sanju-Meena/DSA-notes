@@ -1,7 +1,5 @@
 // Hw is study about padding and greedy alignment;
-#include<iostream>
-#include<string>
-#include<vector>
+#include<bits/stdc++.h>
 
 #include"00_actor.cpp" 
 using namespace std;

@@ -1,11 +1,5 @@
 // HW diagonal order traversal;
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
-#include<sort>
-
+#include<bits/stdc++.h> 
 using namespace std;
 /*
 Q1: zig-zag traversal or spiral traversal;

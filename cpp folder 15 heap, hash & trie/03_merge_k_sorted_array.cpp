@@ -1,8 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
+#include<bits/stdc++.h>
 using namespace std;
 // Q. Given n array you have to merge all array and print an array that are sorted (you don't take space more than o(n) while using any data str.)
 // same question for linklist (leetcode pr solution dala hai);

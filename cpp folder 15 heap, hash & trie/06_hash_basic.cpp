@@ -1,9 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<unordered_map>
-#include<vector>
-#include<string>
+#include<bits/stdc++.h>
 using namespace std;
 int main(){
     string st = "mera naam sanjay hai";
@@ -48,8 +43,8 @@ int main(){
     cout<<"size of map is "<<m.size()<<endl;
     
     // to check key is present or not;
-    auto i = m.find("amisha"); // TC = O(log(n))
-    if(i == m.end()){cout<<"amisha is not present\n";}//m.find take only key value.
+    auto i = m.find("mahi"); // TC = O(log(n))
+    if(i == m.end()){cout<<"mahi is not present\n";}//m.find take only key value.
     else{cout<<(*i).first<<" "<<(*i).second<<endl;}
     
     auto its = m.find("sanjay"); // TC = O(log(n));

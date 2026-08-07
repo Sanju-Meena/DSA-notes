@@ -1,7 +1,4 @@
-#include<iostream>
-#include<vector>
-#include<stack>
-
+#include<bits/stdc++.h>
 using namespace std;
 // // Q1: easy ::celebrity problem : everyone knows celebrity but celebrity known noone;
 // // Q2 : max rectangle in binary matrix;

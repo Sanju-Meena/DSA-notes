@@ -41,13 +41,7 @@ Space Complexity: O(V + E) This is because you store one entry for each vertex (
 Time Complexity :Check for edge (i, j): O(k), K is the number of neighbors of vertex i.In the worst case, this is O(V).
 
 */
-   
-
-#include<iostream>
-#include<vector>
-#include<list>
-#include<queue>
-
+#include<bits/stdc++.h>
 using namespace std;
 
 void bfs_Tra(int node, vector<bool> &isvisited,vector<vector<int> > adj,vector<int> &ans){

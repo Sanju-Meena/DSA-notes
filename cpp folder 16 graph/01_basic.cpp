@@ -43,11 +43,7 @@ For unweighted graphs: matrix[i][j] = 1 if an edge exists, otherwise 0.
     Time Complexity :Check for edge (i, j): O(k), K is the number of neighbors of vertex i.In the worst case, this is O(V).
     
     */
-   #include<iostream>
-   #include<map>
-   #include<list>
-   #include<vector>
-   #include<unordered_map>
+   #include<bits/stdc++.h>
    using namespace std;
    
 template<typename T> 

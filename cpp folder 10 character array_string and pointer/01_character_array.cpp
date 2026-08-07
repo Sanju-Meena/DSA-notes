@@ -29,7 +29,7 @@ int main(){
 
     char arrr[20] = {"mahi maar raha hai "} ;
     cout<<arrr<<"\n";
-    char brr[21] = {'k','a','j','a','l','\0','g','f'} ;
+    char brr[21] = {'m','a','p','a','l','\0','j','f'} ;
     cout<<brr<<endl;
     char arr[22] ;
     cin>>arr ;

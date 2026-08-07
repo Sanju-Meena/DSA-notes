@@ -17,7 +17,7 @@ for(int i = 0;i<10;i++){
 cout<<endl;
 cout<<"value at 15 number is "<<second[15]<<endl;
 // char third[5] =  {'k','a','j','a','l'}; --->aise bhi likh sakte hai.
-char school_friend[20] = "kajal khandewal";
+char school_friend[20] = "uday patidar";
 for(int i = 0;i<15;i++){
     cout<<school_friend[i];
 }

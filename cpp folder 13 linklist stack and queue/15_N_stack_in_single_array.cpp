@@ -1,5 +1,4 @@
-#include<iostream>
-#include<stack>
+#include<bits/stdc++.h>
 using namespace std;
 // Q:1 implement n stack in one array;
 // Q:2 getmin and pop function work in O(1) time complicity;

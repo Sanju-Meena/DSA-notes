@@ -1,9 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<unordered_map>
-#include<vector>
-#include<string>
+#include<bits/stdc++.h>
 using namespace std;
 /*
 string word = "power";

@@ -1,6 +1,4 @@
-#include<iostream>
-#include<string>
-#include<vector>
+#include<bits/stdc++.h>
 using namespace std;
 
 class student{
@@ -133,7 +131,7 @@ int main(){
   cout<<"voting age of female is "<<td.getvoting_age() <<"."<<endl;
   char heroine[20] = "purvi";
   td.setactress(heroine);
-  cout<<"tv serial hot actress name is "<<td.getactress() <<"."<<endl;
+  cout<<"tv serial actress name is "<<td.getactress() <<"."<<endl;
 
   human h1;
   h1.age = 60;
@@ -159,5 +157,4 @@ int main(){
   cout<<"Sanjay fgn is "<<sanjay.getfgn() <<"."<<endl;
   cout<<endl;
 
-  //cout<<"sanjay gf is "<<sanjay.gf<<endl;  //error aayega;
 }

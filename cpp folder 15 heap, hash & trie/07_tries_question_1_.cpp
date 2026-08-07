@@ -1,9 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<unordered_map>
-#include<vector>
-#include<string>
+#include<bits/stdc++.h>
 using namespace std;
 // question is lowest common prefix;(Hint: find childcount and also check it root trinode is terminal node or not;)
 

@@ -20,7 +20,7 @@ int main(){
     cin >> s;
     cout<<s[2]<<endl;
     cout << s << endl;
-    string str = "sanjay meena\0assume to that it's gf is kajal";
+    string str = "sanjay meena\0assume to that it;s a software developer in google";
     std::cout << str << endl;
     int length = str.length();
     cout << length << endl;

@@ -9,10 +9,7 @@ Tree is a non-linear datastructure consist of nodes, where each node stores data
 // HW: 1 to print reverse level order traversal;
 // HW: 2 to print in, pre, and post order using loop;
 
-#include<iostream>
-#include<stack>
-#include<queue>
-
+#include<bits/stdc++.h> 
 using namespace std;
 
 class node{

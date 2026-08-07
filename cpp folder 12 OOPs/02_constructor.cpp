@@ -1,6 +1,4 @@
-#include<iostream>
-#include<string>
-#include<vector>
+#include<bits/stdc++.h>
 using namespace std;
 
 // class k ander cout use nhi kr sakte directly kisi constructor ya distructor k ander he use kr sakte hai;

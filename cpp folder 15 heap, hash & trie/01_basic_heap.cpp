@@ -10,12 +10,7 @@
 // (iii) if a node is in mth index then it's parent is always lie on m/2 index;
 // (iv) in a CBT, leaf node lie from index n/2 + 1 se too nth index tk;
 // delete hamesha root node he karte hai heap mai;
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
-
+#include<bits/stdc++.h>
 using namespace std;
 
 class heap{

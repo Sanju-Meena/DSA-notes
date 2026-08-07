@@ -4,7 +4,7 @@ using namespace std;
 int main(){ 
 pair<float,string> pa;
 // pa = make_pair(2.45,"abc") ;//is type se values dalte hai.
-pa = {2.765,"Kajal"} ;
+pa = {2.765,"sanjay"} ;
 cout<<pa.first<<" "<<pa.second<<endl ;
 
 pair<int , string> p1 = pa; // pa ki copy jayegi p1 mai.

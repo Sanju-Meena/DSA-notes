@@ -7,19 +7,10 @@ using namespace std;
 // ans : step 3- write badi problem;
 // ans : step 4- write return answer;
 
-int factorial(int n){
-    if(n == 1){return 1;}
-    // n! = n * n-1!  ;
-    else{
-        int chotiproblem = factorial(n-1);
-        int badiproblem = n * chotiproblem;
-        return badiproblem;
-    }
-} 
 
 /* Start explanation:-
-   1. In recursion base case se pata chalta hai ki rukna kb hai agar nhi likhoge too segmentation fault aayega.                      
-   2. In base case return likhna mandatory hai.
+1. In recursion base case se pata chalta hai ki rukna kb hai agar nhi likhoge too segmentation fault aayega.                      
+2. In base case return likhna mandatory hai.
    3. We required recursive relation.
    4. function call, stack memory mai jati hai.
   //  Recursion are of 2 type:-
@@ -28,8 +19,18 @@ int factorial(int n){
 
   2 Initial base case then recursive relation and then processing.   
   2.1  This type is called head recursion bcz recursive relation is before processing. 
-   ****matlab RR last too tail recursion nahi too head recursion;****
-*/
+  ****matlab RR last too tail recursion nahi too head recursion;****
+  */
+
+  int factorial(int n){
+    if(n == 1){return 1;}
+    // n! = n * n-1!  ;
+    else{
+        int chotiproblem = factorial(n-1);
+        int badiproblem = n * chotiproblem;
+        return badiproblem;
+    }
+} 
 
 int power(int n){
     if(n == 1){return 2;}

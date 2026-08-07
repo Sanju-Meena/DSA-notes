@@ -14,13 +14,13 @@ void printmap(unordered_map<int,string> &m){
 
 int main(){
     unordered_map<int,string> m;
-    m[1] = "priyanka" ; //TC = O(1) ;
-    m[5] = "kajal" ;
-    m[3] = "mahi" ;
+    m[1] = "priyanka chopra" ; //TC = O(1) ;
+    m[5] = "kajal agarwal" ;
+    m[3] = "mahi maar rha hai" ;
     m[2]; 
     m[3];
-    m.insert({4,"samiksha"});
-    m[4] = "somi" ;
+    m.insert({4,"kriti"});
+    m[4] = "shradha" ;
     cout<<m[1]<<endl;
     printmap(m) ;
 

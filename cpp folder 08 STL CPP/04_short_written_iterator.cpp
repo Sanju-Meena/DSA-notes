@@ -31,8 +31,8 @@ int main(){
         cout<<value<<" ";
     }
     cout<<endl;
-    vector<pair<int,int>> kajal = {{1,2},{3,4},{5,6}} ;
-    for(auto value : kajal){
+    vector<pair<int,int>> ka = {{1,2},{3,4},{5,6}} ;
+    for(auto value : ka){
         cout<<value.first<<" "<<value.second<<endl;
     }
 }

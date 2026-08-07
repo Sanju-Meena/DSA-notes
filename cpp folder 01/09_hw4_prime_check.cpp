@@ -13,7 +13,6 @@ int main(){
         }
         i++ ;
     }
-    if(n<2){cout<<"not prime"<<endl ;}
-    else if(prime==1){cout<<"Not prime";}
+    if(n<2 && prime==1){cout<<"Not prime";}
     else{cout<<"prime";}
 }

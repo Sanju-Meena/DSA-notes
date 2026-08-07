@@ -1,6 +1,4 @@
-#include<iostream>
-#include<string>
-#include<vector>
+#include<bits/stdc++.h>
 using namespace std;
 //hame class k ander heap mai memory allot karani hai too constructor k ander karane hoti hai; 
 class hero{

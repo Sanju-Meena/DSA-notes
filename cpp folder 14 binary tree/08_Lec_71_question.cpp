@@ -1,10 +1,4 @@
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
-#include<algorithm>
-
+#include<bits/stdc++.h> 
 using namespace std;
 // Q1: check in a tree, where sum of two nodes value is equal to target value or not;
 // Q2; flat the tree and preapare a linklist which is sorted;

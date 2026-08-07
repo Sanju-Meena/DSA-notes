@@ -4,11 +4,7 @@
 // Q3: Minimum cost of ropes;
 // Q4: Convert bst to min heap;
 // Q5: Find kth largest sum of a subarray;
-#include<iostream>
-#include<stack>
-#include<queue>
-#include<map>
-#include<vector>
+#include<bits/stdc++.h>
 using namespace std;
 
 class node{

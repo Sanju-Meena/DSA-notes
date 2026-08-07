@@ -15,12 +15,12 @@ void printmap(map<int,string> &m){
 
 int main(){
     map<int,string> m; //1 st datatype key and 2 is it's value.
-    m[1] = "priyanka" ; //TC = O(log(n)) ;
-    m[5] = "kajal" ;
-    m[3] = "mahi" ;
+    m[1] = "priyanka chopra" ; //TC = O(log(n)) ;
+    m[5] = "kajal agarwal" ;
+    m[3] = "mahi maar rha hai" ;
     m[2]; //iski bhi TC O(log(n)) hogi ;but value string type hai too empty string aayegi or int hoti too 0 store hoti.
     //another way to fill value in map.
-    m.insert({4,"samiksha"});
+    m.insert({4,"kriti saon"});
     m[4] = "saloni" ; //samiksha ko hata kr ye saloni store karega.
     m[3] = "srileela";
     printmap(m) ;
