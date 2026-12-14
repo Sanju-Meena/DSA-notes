@@ -37,7 +37,7 @@ Time Complexity: O(1), You just look up matrix[i][j].
 #2: Adjacency List: A list represents a graph as an array of lists.The index i correspond to vertex i,
 and the list at that index stores all the vertices that i is connected to.
 Example: If A is connected to B and C, the list for A would be [B, C].
-Space Complexity: O(V + E) This is because you store one entry for each vertex (V) and one entry for each edge (E).
+Space Complexity: O(2*E) This is because you store one entry for each vertex (V) and one entry for each edge (E).
 Time Complexity :Check for edge (i, j): O(k), K is the number of neighbors of vertex i.In the worst case, this is O(V).
 
 */

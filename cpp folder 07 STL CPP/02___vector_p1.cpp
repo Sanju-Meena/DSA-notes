@@ -17,10 +17,10 @@ void printvec(vector<int> v){
 
 int main(){
     vector<int> ar = { 1,2,3}; 
-    printvec(ar) ;
+    printvec(ar);
     //vector<int> arr ;//vector of int;
-    vector<int> p(5) ;    
-    printvec(p) ;
+    vector<int> p(5);    
+    printvec(p);
     p.push_back(3) ;
     printvec(p) ;
 
@@ -44,18 +44,19 @@ int main(){
     printvec(arr) ;
     vector<int> asd = arr ; //TC = O(n) ; and asd copy hai actual nahi;
     asd.push_back(6) ;
-    printvec(asd) ;
-    printvec(arr) ;
-    arr.clear() ;
-    printvec(arr) ;
-    printvec(asd) ;
+    printvec(asd);
+    printvec(arr);
+    arr.clear();
+    printvec(arr);
+    printvec(asd);
     cout<<"size : "<< arr.size()<<" ";
     cout<<"capacity : "<< arr.capacity()<<endl;
     
-    arr[2] = 9 ;
+    arr[2] = 9;
     cout<<arr[0]<<" " <<arr[1]<<" ";
     cout<<arr[2]<<" " <<endl;    
     cout<<"size : "<< arr.size()<<" ";
     cout<<"capacity : "<< arr.capacity()<<endl;
     
+
 }
